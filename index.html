@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Velocar | Ultimate Driving Machine</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="navbar">
+    <a href="#home" class="brand">
+      <span class="logo"></span>
+      <span class="brand-name">VELOCAR</span>
+    </a>
+    <button class="menu-btn" id="menuBtn">&#9776;</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#models">Models</a>
+      <a href="#configurator">Configurator</a>
+      <a href="#electric">Electric</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a href="#configurator" class="btn btn-blue nav-btn">Build Your Velocar</a>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="slide active">
+      <img src="images (18).jfif" alt="Velo R Competition">
+      <div class="slide-text">
+        <p class="small-title">The ultimate driving machine</p>
+        <h1>Velo R Competition</h1>
+        <p class="lead">Experience the power of pure performance.</p>
+        <a href="#configurator" class="btn btn-white">Explore Model</a>
+        <a href="#models" class="btn btn-outline">Discover More</a>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="images (19).jfif" alt="Velo GT Coupe">
+      <div class="slide-text">
+        <p class="small-title">Pure presence</p>
+        <h1>Velo GT Coupe</h1>
+        <p class="lead">Elegant lines. Relentless energy.</p>
+        <a href="#configurator" class="btn btn-white">Explore Model</a>
+        <a href="#models" class="btn btn-outline">Discover More</a>
+      </div>
+    </div>
+    <div class="slide">
+      <img src="images (20).jfif" alt="Velo X Touring">
+      <div class="slide-text">
+        <p class="small-title">Luxury redefined</p>
+        <h1>Velo X Touring</h1>
+        <p class="lead">Space, comfort and capability for every journey.</p>
+        <a href="#configurator" class="btn btn-white">Explore Model</a>
+        <a href="#models" class="btn btn-outline">Discover More</a>
+      </div>
+    </div>
+
+    <div class="counter"><b id="current">01</b>/03</div>
+    <div class="arrows">
+      <button id="prevBtn">&#10094;</button>
+      <button id="nextBtn">&#10095;</button>
+    </div>
+  </section>
+
+  <section class="section" id="models">
+    <div class="container">
+      <p class="small-title blue center">Explore the range</p>
+      <h2 class="center">Our Velocar Models</h2>
+      <p class="sub center">Find the Velocar that matches your style</p>
+      <div class="model-grid" id="modelGrid"></div>
+    </div>
+  </section>
+
+  <section class="section grey" id="configurator">
+    <div class="container">
+      <p class="small-title blue center">Make it yours</p>
+      <h2 class="center">Configure Your Velocar</h2>
+      <p class="sub center">Choose your model, color and discover its price</p>
+
+      <div class="config-box">
+        <div class="config-left">
+          <img id="configImg" src="images (21).jfif" alt="Car">
+          <h4 id="configName"></h4>
+          <p class="sub" id="configTag"></p>
+        </div>
+
+        <div class="config-right">
+          <label>Select Your Model</label>
+          <select id="modelSelect"></select>
+
+          <label>Choose Exterior Color</label>
+          <div class="colors" id="colors"></div>
+          <p class="sub">Selected Color: <b id="colorName">Black</b></p>
+
+          <div class="price-box">
+            <small>Estimated Starting Price</small>
+            <div class="price" id="configPrice"></div>
+            <small>Actual price may vary with options and local taxes.</small>
+          </div>
+
+          <button class="btn btn-blue btn-full" id="requestBtn">Request Information</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="electric" id="electric">
+    <img src="images (22).jfif" alt="Electric car charging">
+    <div class="container electric-text">
+      <p class="small-title">The future is electric</p>
+      <h2>Velocar Electric</h2>
+      <p class="lead">Discover a new era of driving with innovative electric mobility.</p>
+      <a href="#contact" class="btn btn-white">Explore Electric Models</a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <p class="small-title blue center">Why Velocar?</p>
+      <h2 class="center">Innovation Meets Performance</h2>
+      <div class="features">
+        <div class="feature">
+          <div class="icon yellow">&#9889;</div>
+          <h4>Performance</h4>
+          <p>Powerful engines and exceptional driving dynamics.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">&#10022;</div>
+          <h4>Technology</h4>
+          <p>Modern technology and intelligent driving systems.</p>
+        </div>
+        <div class="feature">
+          <div class="icon">&#9670;</div>
+          <h4>Luxury</h4>
+          <p>Premium interiors and sophisticated design.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section grey" id="contact">
+    <div class="container small">
+      <p class="small-title blue center">Get in touch</p>
+      <h2 class="center">Contact Velocar</h2>
+      <p class="sub center">Leave your information and we will get back to you</p>
+      <form id="form">
+        <input type="text" id="name" placeholder="Your full name">
+        <input type="email" id="email" placeholder="Your email address">
+        <textarea id="message" rows="4" placeholder="Your message..."></textarea>
+        <button type="submit" class="btn btn-blue btn-full">Send Message</button>
+        <p class="status" id="status"></p>
+      </form>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-top">
+      <div>
+        <span class="logo"></span>
+        <div class="brand-name">VELOCAR</div>
+      </div>
+      <div>
+        <h5>Explore</h5>
+        <a href="#home">Home</a>
+        <a href="#models">Models</a>
+        <a href="#configurator">Configurator</a>
+      </div>
+      <div>
+        <h5>Discover</h5>
+        <a href="#electric">Electric</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <span>&copy; 2026 Velocar. Student project.</span>
+      <span>All rights reserved.</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
